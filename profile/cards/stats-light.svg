@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="340" viewBox="0 0 630 340" role="img" aria-label="GitHub Stats">
+  <title>GitHub Stats</title>
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url(data:font/woff2;base64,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) format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url(data:font/woff2;base64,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) format('woff2');
+}
+    .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
+    .t-mono { font-family: 'JetBrains Mono', monospace; }
+    .t-pri { fill: #1E0B0C; }
+    .t-sec { fill: #7A5E5A; }
+    @keyframes dw0{0%{opacity:0;transform:translateY(-28px)}4.2%,88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw1{0%,1.44%{opacity:0;transform:translateY(-28px)}5.64%,88.11%{opacity:1;transform:translateY(0)}94.11%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw2{0%,2.89%{opacity:0;transform:translateY(-28px)}7.09%,88.22%{opacity:1;transform:translateY(0)}94.22%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw3{0%,4.33%{opacity:0;transform:translateY(-28px)}8.53%,88.33%{opacity:1;transform:translateY(0)}94.33%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw4{0%,5.78%{opacity:0;transform:translateY(-28px)}9.98%,88.44%{opacity:1;transform:translateY(0)}94.44%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw5{0%,7.22%{opacity:0;transform:translateY(-28px)}11.42%,88.56%{opacity:1;transform:translateY(0)}94.56%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw6{0%,8.67%{opacity:0;transform:translateY(-28px)}12.87%,88.67%{opacity:1;transform:translateY(0)}94.67%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw7{0%,10.11%{opacity:0;transform:translateY(-28px)}14.31%,88.78%{opacity:1;transform:translateY(0)}94.78%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw8{0%,11.56%{opacity:0;transform:translateY(-28px)}15.76%,88.89%{opacity:1;transform:translateY(0)}94.89%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw9{0%,13%{opacity:0;transform:translateY(-28px)}17.2%,89%{opacity:1;transform:translateY(0)}95%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw10{0%,14.44%{opacity:0;transform:translateY(-28px)}18.64%,89.11%{opacity:1;transform:translateY(0)}95.11%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw11{0%,15.89%{opacity:0;transform:translateY(-28px)}20.09%,89.22%{opacity:1;transform:translateY(0)}95.22%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw12{0%,17.33%{opacity:0;transform:translateY(-28px)}21.53%,89.33%{opacity:1;transform:translateY(0)}95.33%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw13{0%,18.78%{opacity:0;transform:translateY(-28px)}22.98%,89.44%{opacity:1;transform:translateY(0)}95.44%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw14{0%,20.22%{opacity:0;transform:translateY(-28px)}24.42%,89.56%{opacity:1;transform:translateY(0)}95.56%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw15{0%,21.67%{opacity:0;transform:translateY(-28px)}25.87%,89.67%{opacity:1;transform:translateY(0)}95.67%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw16{0%,23.11%{opacity:0;transform:translateY(-28px)}27.31%,89.78%{opacity:1;transform:translateY(0)}95.78%,100%{opacity:0;transform:translateY(6px)}}@keyframes dw17{0%,24.56%{opacity:0;transform:translateY(-28px)}28.76%,89.89%{opacity:1;transform:translateY(0)}95.89%,100%{opacity:0;transform:translateY(6px)}}
+.dw0{animation:dw0 12s cubic-bezier(.22,1,.36,1) infinite}.dw1{animation:dw1 12s cubic-bezier(.22,1,.36,1) infinite}.dw2{animation:dw2 12s cubic-bezier(.22,1,.36,1) infinite}.dw3{animation:dw3 12s cubic-bezier(.22,1,.36,1) infinite}.dw4{animation:dw4 12s cubic-bezier(.22,1,.36,1) infinite}.dw5{animation:dw5 12s cubic-bezier(.22,1,.36,1) infinite}.dw6{animation:dw6 12s cubic-bezier(.22,1,.36,1) infinite}.dw7{animation:dw7 12s cubic-bezier(.22,1,.36,1) infinite}.dw8{animation:dw8 12s cubic-bezier(.22,1,.36,1) infinite}.dw9{animation:dw9 12s cubic-bezier(.22,1,.36,1) infinite}.dw10{animation:dw10 12s cubic-bezier(.22,1,.36,1) infinite}.dw11{animation:dw11 12s cubic-bezier(.22,1,.36,1) infinite}.dw12{animation:dw12 12s cubic-bezier(.22,1,.36,1) infinite}.dw13{animation:dw13 12s cubic-bezier(.22,1,.36,1) infinite}.dw14{animation:dw14 12s cubic-bezier(.22,1,.36,1) infinite}.dw15{animation:dw15 12s cubic-bezier(.22,1,.36,1) infinite}.dw16{animation:dw16 12s cubic-bezier(.22,1,.36,1) infinite}.dw17{animation:dw17 12s cubic-bezier(.22,1,.36,1) infinite}
+    @media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+  </style>
+  <rect class="card-bg" x="1" y="1" width="628" height="338" rx="14"/>
+  
+    <g>
+      <rect x="30" y="25" width="12" height="12" rx="2.5" fill="#E1141A"/>
+      <text x="52" y="36" class="t-mono t-pri" font-size="14" font-weight="700">STATS</text>
+      
+  <g transform="translate(502, 20)">
+    <rect x="0" y="0" width="96" height="22" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+    <rect x="7" y="7" width="8" height="8" rx="2" fill="#E1141A"/>
+    <text x="20" y="14.5" class="t-mono t-sec" font-size="10.5" font-weight="700">Sample data</text>
+  </g>
+      <line x1="30" y1="54" x2="600" y2="54" stroke="#EAD3CC" stroke-width="1"/>
+    </g>
+    
+      <g>
+        <text x="91" y="117.0" text-anchor="middle" class="t-mono t-pri dw10" font-size="14" font-weight="700">412</text>
+        <rect class="dw0" x="64" y="266.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw1" x="64" y="251.0" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw2" x="64" y="235.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw3" x="64" y="220.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw4" x="64" y="204.5" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw5" x="64" y="189.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw6" x="64" y="173.5" width="54" height="12" rx="2.5" fill="#E1141A"/>
+        <rect class="dw7" x="64" y="158.0" width="54" height="12" rx="2.5" fill="#E1141A"/>
+        <rect class="dw8" x="64" y="142.5" width="54" height="12" rx="2.5" fill="#E1141A"/>
+        <rect class="dw9" x="64" y="127.0" width="54" height="12" rx="2.5" fill="#9A0B10"/>
+        <text x="91" y="306" text-anchor="middle" class="t-mono t-sec" font-size="12.5">Commits</text>
+      </g>
+
+      <g>
+        <text x="203" y="179.0" text-anchor="middle" class="t-mono t-pri dw8" font-size="14" font-weight="700">28</text>
+        <rect class="dw2" x="176" y="266.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw3" x="176" y="251.0" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw4" x="176" y="235.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw5" x="176" y="220.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw6" x="176" y="204.5" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw7" x="176" y="189.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <text x="203" y="306" text-anchor="middle" class="t-mono t-sec" font-size="12.5">PRs</text>
+      </g>
+
+      <g>
+        <text x="315" y="194.5" text-anchor="middle" class="t-mono t-pri dw9" font-size="14" font-weight="700">14</text>
+        <rect class="dw4" x="288" y="266.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw5" x="288" y="251.0" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw6" x="288" y="235.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw7" x="288" y="220.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw8" x="288" y="204.5" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <text x="315" y="306" text-anchor="middle" class="t-mono t-sec" font-size="12.5">Issues</text>
+      </g>
+
+      <g>
+        <text x="427" y="179.0" text-anchor="middle" class="t-mono t-pri dw12" font-size="14" font-weight="700">18</text>
+        <rect class="dw6" x="400" y="266.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw7" x="400" y="251.0" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw8" x="400" y="235.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw9" x="400" y="220.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw10" x="400" y="204.5" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw11" x="400" y="189.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <text x="427" y="306" text-anchor="middle" class="t-mono t-sec" font-size="12.5">Stars</text>
+      </g>
+
+      <g>
+        <text x="539" y="179.0" text-anchor="middle" class="t-mono t-pri dw14" font-size="14" font-weight="700">26</text>
+        <rect class="dw8" x="512" y="266.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw9" x="512" y="251.0" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw10" x="512" y="235.5" width="54" height="12" rx="2.5" fill="#F7C6BF"/>
+        <rect class="dw11" x="512" y="220.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw12" x="512" y="204.5" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <rect class="dw13" x="512" y="189.0" width="54" height="12" rx="2.5" fill="#F08A80"/>
+        <text x="539" y="306" text-anchor="middle" class="t-mono t-sec" font-size="12.5">Repos</text>
+      </g>
+  
+</svg>

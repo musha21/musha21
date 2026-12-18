@@ -1,0 +1,119 @@
+{
+  "username": "musha21",
+  "shortName": "MUSHARAF",
+  "role": "Aspiring AI Software Engineer & Creative Designer",
+  "location": "Kandy, Sri Lanka",
+  "photo": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "feat: building animated SVG profile cards & AI tools",
+      "date": "today"
+    },
+    {
+      "message": "learn: GraphQL pipelines, shader visuals & LLM agents",
+      "date": "this week"
+    },
+    {
+      "message": "ship: multibiz-expense-app with AI bill scanning",
+      "date": "last month"
+    },
+    {
+      "message": "init: first commit — started CS + AI engineering",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "React Native", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Java", "icon": "java" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Expo", "icon": "expo" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css3" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+  "projects": [
+    {
+      "name": "torento",
+      "url": "https://github.com/musha21/torento",
+      "description": "Modern vehicle rental web platform for browsing, booking, and managing listings.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["TypeScript", "Web", "Booking"]
+    },
+    {
+      "name": "multibiz-expense-app",
+      "url": "https://github.com/musha21/multibiz-expense-app",
+      "description": "Multi-business finance mobile app with loan tracking and AI bill scanning.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["React Native", "Expo", "AI"]
+    },
+    {
+      "name": "smartbiz-business-suite-backend",
+      "url": "https://github.com/musha21/smartbiz-business-suite-backend",
+      "description": "AI-powered business management suite for SMEs to automate, analyse, and grow.",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "tags": ["Java", "AI", "SME"]
+    },
+    {
+      "name": "20v",
+      "url": "https://github.com/musha21/20v",
+      "description": "Ground management app for tracking daily cash collections, player dues, and expenses.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["React", "Vite", "Supabase"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@musha21",
+      "url": "https://instagram.com/musha21",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@musha21",
+      "url": "https://github.com/musha21",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "Mohammad Musharraf",
+      "url": "https://linkedin.com/in/musha21",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "hello@musha21.dev",
+      "url": "mailto:hello@musha21.dev",
+      "icon": "email"
+    }
+  ],
+  "colours": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
